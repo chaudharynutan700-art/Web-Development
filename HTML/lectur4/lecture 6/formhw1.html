@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h1 {
+              text-align: center;
+        }
+        .buttons{
+            text-align: center;
+            margin-top:20px ;
+        }
+    </style>
+</head>
+<body>
+    <div>
+                     <h1> Novell Services Login</h1>
+        <form>
+            <br><br>
+            <label for=" username"> Username: </label>
+            <input type=" text" id="username">
+            <br><br>
+            <label for="pw"> Password:</label>
+            <input type="password" id="pw">
+            <br><br>
+            <label for="COE">City of Employment:</label>
+            <input type="text" id="COE" >
+            <br><br>
+            <label for="ws" >Web server: </label>
+            
+            <select id="ws" >
+                <option value="" selected disable>--choose a server--</option>
+                <option>A1</option>
+                <option>B2</option>
+                <option>c3</option>
+            </select>
+            <br><br>
+            <label for="role">Please specify your role:</label>
+            <br>
+           
+            <input type="radio"  id="A" name="role" >
+             <label for=" A">Admin</label>
+            <br>
+            
+            <input type="radio" id="E" name="role" >
+            <label for="E">Engineer</label>
+            <br>
+           
+            <input type="radio" id="M" name="role">
+            <label for="M">Manager</label>
+            <br>
+            
+            <input type="radio" id="G" name="roles">
+            <label for="G">Guest</label>
+            <br><br>
+            <br>
+            <label for="ss">Single Singn-on to the following</label>
+            <br><input type="checkbox" id="mail">
+            <label for="mail">Mail</label>
+            <br>
+           
+            <input type="checkbox">
+             <label for="pay roll">Payroll</label>
+            <br>
+            
+            <input type="checkbox" id="Self service">
+            <label for="Self service">Self-service</label>
+            <br><br>
+            
+             
+             <div class="buttons">
+    <button type="submit">Login</button>
+    <button type="reset">Reset</button>
+</div> </form>
+    </div>
+</body>
+</html> 

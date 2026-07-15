@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+
+<body>
+  <h1>Forms</h1>
+  <div>
+    <form action=" welcomepage.html" target="_blank">
+      <fieldset>
+        <legend> Enter Your Basic Information </legend>
+        <label for="FullName"> FullName:</label>
+        <input type="text" id="FullName" placeholder=" Enter your Name " required>
+        <br>
+        <br>
+        <label for="Password"> Enter your Password</label>
+        <input type="password" id="Password" placeholder=" Enter your password">
+        <br>
+        <br>
+        <label for="Check BOX"> Are you 18+</label>
+        <input type="checkbox" id="Check Box">
+        <br>
+        <br>
+        <label for="Phone Number">Enter yor Phone No:</label>
+        <input type="number" id="Phone Number" minlength="10" min="0" maxlength="10">
+        <br>
+        <br>
+        <label for="Female">Gender: </label>
+        <label for="male">Male: </label>
+        <input type="radio" id="male" name="Female">
+        <label for="" Female>Female: </label>
+        <input type="radio" id="Female" name="Female">
+        <br>
+        <br>
+        <label for="DOB">Enter Your DOB</label>
+        <input type="date" id="DOB">
+        <br>
+        <br>
+        <label for="file">Upload File</label>
+        <input type="file" id="file">
+        <br><br>
+        <label for="city">Select your City </label>
+        <select name="city" id="city">
+          <option value=" ">Delhi</option>
+          <option value=" ">Mumbai</option>
+          <option value=" ">Noida</option>
+          <option value=" " selected>Kolkata</option>
+          <option value=" ">Jaipur</option>
+        </select>
+        <br>
+        <br>
+        <input type="Submit">
+        <button type="submit"> Submit The Form </button>
+      </fieldset>
+    </form>
+  </div>
+</body>
+
+</html>
